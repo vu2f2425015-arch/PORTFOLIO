@@ -770,7 +770,12 @@ main{padding-left:16px!important;padding-right:16px!important;padding-bottom:32p
 .kpi-card-inner{padding:14px 8px!important;background:linear-gradient(145deg,rgba(59,130,246,.22),rgba(192,132,252,.08))!important}
 .section-header-rule{font-size:26px!important;border-left:0;padding-left:0!important}.section-header-rule::after{left:0;width:48px;border-radius:4px}
 .bg-level-1,#research article,.win,.terminal-bg{border-radius:20px!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
-.demo-row{padding-bottom:28px;border-bottom:1px solid rgba(96,165,250,.2)}
+.demo-row{display:flex!important;flex-direction:column;gap:0!important;margin-bottom:20px!important;padding-top:18px;overflow:hidden;border:1px solid rgba(96,165,250,.28);border-radius:20px;background:rgba(5,8,20,.92)}
+.demo-row>.bg-level-1{display:contents}.demo-row>.hr-spot::after{display:none}
+.demo-row>.bg-level-1>*{margin-left:18px;margin-right:18px}
+.demo-row>.bg-level-1>:last-child:has(a){order:1;margin-bottom:18px}
+.demo-row>.win{border:0!important;border-radius:0!important;background:transparent!important}.demo-row>.win>.win-bar{display:none}
+.demo-row>.win>.win-body{padding:10px 18px 18px}
 #modelview{height:320px}
 input:not([type=range]){font-size:16px!important;min-height:46px}
 #projects .grid.gap-xl{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;margin:0 -16px;padding:4px 16px 12px;scroll-padding:0 16px;scrollbar-width:none}
