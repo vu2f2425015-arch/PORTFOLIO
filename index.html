@@ -752,6 +752,47 @@ nav a.hr-on{color:#60a5fa!important}
 @keyframes hr-up{from{opacity:0;transform:translateY(14px)}}@keyframes hr-glow{to{box-shadow:0 0 18px rgba(192,132,252,.7)}}@keyframes hr-gold{to{box-shadow:0 0 28px rgba(251,191,36,.3)}}
 @media(prefers-reduced-motion:reduce){#hr-swap,#hr-dlg,.hr-btn.glow,.hr-win{animation:none!important}}
 </style>
+<style id="mobile-only">
+#m-tabs,.m-dots,.m-more{display:none}
+@media (max-width:767px){
+html{scroll-padding-top:76px}
+body{overflow-x:hidden;padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
+main{padding-left:16px!important;padding-right:16px!important;padding-bottom:32px!important}
+.mb-xxl{margin-bottom:48px!important}.mb-xl{margin-bottom:24px!important}.p-lg{padding:18px!important}.pl-6{padding-left:16px!important}.gap-xl{gap:16px!important}
+#about{padding-top:20px!important}
+#about h1{font-size:clamp(38px,13vw,64px)!important;line-height:1!important;letter-spacing:-.04em;background:linear-gradient(160deg,#fff 35%,#60A5FA 70%,#C084FC);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+#about h1+p{gap:10px}#about .m-sep{display:none}
+#about h1+p>span:last-child{border:1px solid rgba(74,222,128,.4);border-radius:99px;padding:5px 12px;color:#4ade80}
+.hr-cta{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+#about .hr-btn{min-height:48px;display:flex;align-items:center;justify-content:center;border-radius:14px;padding:8px 4px}
+#about #hr-open,#about .hr-btn.main{grid-column:1/-1}#about .hr-btn.main{order:-1;font-size:14px}
+#about #bot svg{max-width:250px!important}
+.kpi-card-inner{padding:14px 8px!important;background:linear-gradient(145deg,rgba(59,130,246,.22),rgba(192,132,252,.08))!important}
+.section-header-rule{font-size:26px!important;border-left:0;padding-left:0!important}.section-header-rule::after{left:0;width:48px;border-radius:4px}
+.bg-level-1,#research article,.win,.terminal-bg{border-radius:20px!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.demo-row{padding-bottom:28px;border-bottom:1px solid rgba(96,165,250,.2)}
+#modelview{height:320px}
+input:not([type=range]){font-size:16px!important;min-height:46px}
+#projects .grid.gap-xl{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;margin:0 -16px;padding:4px 16px 12px;scroll-padding:0 16px;scrollbar-width:none}
+#projects .grid.gap-xl>*{flex:0 0 86%;min-width:0;scroll-snap-align:start;opacity:1!important;transform:none!important}
+.m-dots{display:flex;justify-content:center;gap:6px}.m-dots i{width:7px;height:7px;border-radius:9px;background:#334155;transition:width .25s}.m-dots i.on{width:22px;background:#60A5FA}
+.view-details-btn{min-height:44px}
+#filters{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px 16px;padding:0 16px;scrollbar-width:none}.pill{flex:none;min-height:40px;border-radius:99px}
+.stack-card{animation:none!important}.stack-card:hover,.hover-card-glow:hover,.project-card-clickable:hover,.hr-btn:hover{transform:none!important}
+.hr-btn:active,.stack-card:active,.project-card-clickable:active{transform:scale(.97)!important}
+.m-clamp{display:-webkit-box!important;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}.m-clamp.m-open{display:block!important}
+.m-more{display:block;min-height:40px;margin-bottom:8px;color:#60A5FA;font:600 13px 'Inter',sans-serif}
+#contact a,#contact button{min-height:48px}
+#menu-toggle{width:44px;height:44px}#mobile-menu{max-height:calc(100dvh - 64px);overflow:auto}
+#hr-dlg{margin:auto 0 0;width:100%;max-width:100%;max-height:85dvh;border-width:1px 0 0;border-radius:24px 24px 0 0;padding:20px 18px}
+.stack-info-modal-overlay{align-items:flex-end;padding:0}.stack-info-modal-box{max-width:none;border-radius:24px 24px 0 0}
+.proj-back-btn{min-height:44px}
+#m-tabs{display:flex;position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:60;padding:6px;border-radius:24px;background:rgba(7,11,28,.96);border:1px solid rgba(96,165,250,.3);box-shadow:0 10px 30px rgba(59,130,246,.3)}
+#m-tabs a{flex:1;display:flex;flex-direction:column;align-items:center;padding:6px 0;border-radius:18px;color:#94a3b8;font:600 10.5px 'Inter',sans-serif}
+#m-tabs .material-symbols-outlined{font-size:22px}#m-tabs a.on{background:linear-gradient(135deg,#3B82F6,#8b5cf6);color:#fff}
+#hr-top{bottom:calc(90px + env(safe-area-inset-bottom,0px))!important}
+}
+</style>
 </head>
 <body class="bg-level-0 font-body-base text-body-base min-h-screen flex flex-col">
 
@@ -834,7 +875,7 @@ nav a.hr-on{color:#60a5fa!important}
       </span>
     </p>
     <p class="hr-role">AI/ML student <span id="hr-swap">who turns models into apps</span></p>
-    <div class="hr-cta"><button type="button" class="hr-btn glow" id="hr-open">⚡ 30-second recruiter view</button><a class="hr-btn main" href="https://drive.google.com/file/d/1LpfSqeHYWPikqs1NS4r2mFTArI1ObKRF/view?usp=sharing" target="_blank" rel="noopener noreferrer">Resume</a><a class="hr-btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=vu2f2425015@pvppcoe.ac.in&amp;su=Internship%20opportunity" target="_blank" rel="noopener noreferrer">Send email</a><a class="hr-btn " href="https://linkedin.com/in/pankaj-gujuri-0a24973b2" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="hr-btn " href="https://github.com/vu2f2425015-arch" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+    <div class="hr-cta"><button type="button" class="hr-btn glow" id="hr-open">⚡ 30-second recruiter view</button><a class="hr-btn main" href="https://drive.google.com/file/d/1LpfSqeHYWPikqs1NS4r2mFTArI1ObKRF/view?usp=sharing" target="_blank" rel="noopener noreferrer">Resume</a><button type="button" class="hr-btn" data-copy>Copy email</button><a class="hr-btn " href="https://linkedin.com/in/pankaj-gujuri-0a24973b2" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="hr-btn " href="https://github.com/vu2f2425015-arch" target="_blank" rel="noopener noreferrer">GitHub</a></div>
     <!-- About Me -->
     <p class="font-body-base text-body-base text-on-surface-variant max-w-2xl mb-lg">
       I'm a B.E. CSE (AI/ML) student with two remote internships behind me. I've trained and compared sentiment models, built NLP and recruitment apps, deployed 2 dashboards and co-authored research reports. I like taking ideas from notebook to deployed app — and writing up what I learn along the way. Currently looking for an AI/ML or Data Science internship where I can keep building real tools, keep publishing, and grow fast alongside a team that ships.
@@ -2464,7 +2505,7 @@ pet.innerHTML=`<g id="side">${tail}${leg(1)}${leg(1)}<g class="bd"><ellipse cx="
 const $=s=>pet.querySelector(s),all=(v,c)=>[...$('#'+v).querySelectorAll(c)],set=(e,a,v)=>e.setAttribute(a,v);
 const V=['side','front','back','sleep'],legs=all('side','.leg'),order=[legs[2],legs[0],legs[3],legs[1]],HX=[52,62,90,99],HY=[84,82,86,83];
 const SPEED=225;
-let mx=innerWidth-50,my=innerHeight-90,x=mx+6,y=my+38,idle=9,alert=0,view='sleep',heading='side',face=1,tilt=0,ph=0,go=0,last=0;
+let mx=innerWidth-50,my=innerHeight-(innerWidth<768?170:90),x=mx+6,y=my+38,idle=9,alert=0,view='sleep',heading='side',face=1,tilt=0,ph=0,go=0,last=0;
 const aim=e=>{mx=e.clientX;my=e.clientY};addEventListener('pointermove',aim,{passive:true});addEventListener('pointerdown',aim,{passive:true});
 const eyes=$('#front .face'),[belly,spine]=$('#side .bd').children,clamp=(v,n)=>Math.max(-n,Math.min(n,v)),OFF=[0,.08,.6,.68];
 requestAnimationFrame(function loop(now){
@@ -2568,7 +2609,7 @@ function setupDemo(id){
 <h4>Highlights</h4><p>3 research project reports<br>7th rank in a national-level hackathon<br>Oracle Agentic AI Certified Foundations Associate</p>
 <h4>Open these first</h4><p><a href="https://sentimentscope-api-nj7l.onrender.com/" target="_blank" rel="noopener">SentimentScope</a>: six models compared, 76.22% test accuracy<br><a href="https://vu2f2425015-arch-edupro-analytics-da-edupro-dashboardapp-tom7hr.streamlit.app/" target="_blank" rel="noopener">EduPro Analytics</a>: live dashboard</p>
 <h4>Core skills</h4><p>Python, SQL, Scikit-learn, TensorFlow, Transformers, FastAPI, React</p>
-<div class="hr-cta"><a class="hr-btn main" href="https://drive.google.com/file/d/1LpfSqeHYWPikqs1NS4r2mFTArI1ObKRF/view?usp=sharing" target="_blank" rel="noopener noreferrer">View resume</a><a class="hr-btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=vu2f2425015@pvppcoe.ac.in&amp;su=Internship%20opportunity" target="_blank" rel="noopener noreferrer">Send email</a><a class="hr-btn " href="https://linkedin.com/in/pankaj-gujuri-0a24973b2" target="_blank" rel="noopener noreferrer">LinkedIn</a><button type="button" class="hr-btn" onclick="this.closest('dialog').close()">Close</button></div>
+<div class="hr-cta"><a class="hr-btn main" href="https://drive.google.com/file/d/1LpfSqeHYWPikqs1NS4r2mFTArI1ObKRF/view?usp=sharing" target="_blank" rel="noopener noreferrer">View resume</a><button type="button" class="hr-btn" data-copy>Copy email</button><a class="hr-btn " href="https://linkedin.com/in/pankaj-gujuri-0a24973b2" target="_blank" rel="noopener noreferrer">LinkedIn</a><button type="button" class="hr-btn" onclick="this.closest('dialog').close()">Close</button></div>
 </dialog>
 <script>
 (()=>{const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)],calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -2597,5 +2638,26 @@ if(matchMedia('(pointer:fine)').matches)$$('.project-card-clickable,.demo-row>.b
 const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)l.forEach(a=>a.hash==='#'+e.target.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}),{rootMargin:'-40% 0px -55% 0px'});
 l.forEach(a=>{const t=document.querySelector(a.hash);t&&o.observe(t)})})()</script>
 <style>.stack-card.skill.on{box-shadow:0 0 0 3px #3B82F6}</style>
+<nav id="m-tabs" aria-label="Mobile sections"><a href="#about"><span class="material-symbols-outlined" aria-hidden="true">home</span>Home</a><a href="#projects"><span class="material-symbols-outlined" aria-hidden="true">rocket_launch</span>Projects</a><a href="#m-skills"><span class="material-symbols-outlined" aria-hidden="true">bolt</span>Skills</a><a href="#research"><span class="material-symbols-outlined" aria-hidden="true">article</span>Reports</a><a href="#contact"><span class="material-symbols-outlined" aria-hidden="true">mail</span>Contact</a></nav>
+<script>
+addEventListener('load',()=>{
+const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)];
+const sk=$('#filters')?.closest('section');if(sk)sk.id='m-skills';
+const st=$('#about h1+p>span:last-child');
+if(st&&st.firstChild.nodeType===3){const w=document.createElement('span');w.className='m-sep';w.append(st.firstChild);st.prepend(w);}
+const links=$$('#m-tabs a');
+const mark=()=>{let cur=links[0];links.forEach(a=>{const e=$(a.getAttribute('href'));if(e&&e.getBoundingClientRect().top<innerHeight*.4)cur=a;});
+if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)cur=links.at(-1);
+links.forEach(a=>a.classList.toggle('on',a===cur));};
+addEventListener('scroll',mark,{passive:true});mark();
+const g=$('#projects .grid.gap-xl');
+if(g){const d=document.createElement('div');d.className='m-dots';d.setAttribute('aria-hidden','true');[...g.children].forEach(()=>d.append(document.createElement('i')));g.after(d);
+const up=()=>{const n=g.scrollLeft+g.clientWidth>=g.scrollWidth-4?d.children.length-1:Math.round(g.scrollLeft/(g.children[0].offsetWidth+12));[...d.children].forEach((e,i)=>e.classList.toggle('on',i===n));};
+g.addEventListener('scroll',up,{passive:true});up();}
+if(matchMedia('(max-width:767px)').matches)$$('#about p.max-w-2xl,#research article p').forEach(p=>{p.classList.add('m-clamp');if(p.scrollHeight<=p.clientHeight+2)return;
+const b=document.createElement('button');b.type='button';b.className='m-more';b.textContent='Read more';
+b.onclick=e=>{e.stopPropagation();b.textContent=p.classList.toggle('m-open')?'Show less':'Read more';};p.after(b);});
+});
+</script>
 </body>
 </html>
